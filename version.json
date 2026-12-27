@@ -1,6 +1,6 @@
 {
-  "versionCode":7,
-  "versionName": "2.0.0",
+  "versionCode": 8,
+  "versionName": "2.0.1",
   "apkUrl": "https://github.com/foxgood043-lgtm/najah-updates/releases/latest/download/NajahAlMuslim.apk",
-  "notes": "الإصدار الثاني (2.0.0) - توهج متحرك لإطارات الأيقونات وتحسينات الصوت والثيمات"
+  "notes": "الإصدار 2.0.1: تحسين النطق الصوتي الأوفلاين وإضافة قصص الأنبياء، أيقونات 3D متحركة وتوهّج للخارج ثم للداخل، إصلاح شريط القراءة الأفقي (ظهور أ- و أ+)، إصلاح بناء TtsBridge.kt، وتحديث صفحة عن التطبيق."
 }
